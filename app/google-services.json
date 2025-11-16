@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1053223000289",
+    "firebase_url": "https://choose-me-3ecd7-default-rtdb.firebaseio.com",
+    "project_id": "choose-me-3ecd7",
+    "storage_bucket": "choose-me-3ecd7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053223000289:android:feed9277a0745b26433fa0",
+        "android_client_info": {
+          "package_name": "com.example.choose_me"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0ksaQFcjTzezkNFWKetFQxSFUQ9eZdv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053223000289:android:7ce1e64956dff0a9433fa0",
+        "android_client_info": {
+          "package_name": "com.example.chooseme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0ksaQFcjTzezkNFWKetFQxSFUQ9eZdv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

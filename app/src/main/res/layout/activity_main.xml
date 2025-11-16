@@ -1,0 +1,114 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#d1ae98"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Food Category"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:padding="10dp"
+        android:textColor="#8B0000"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"/>
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textView"
+        android:layout_marginTop="20dp"
+        android:alignmentMode="alignMargins"
+        android:columnCount="2"
+        android:rowCount="3">
+
+        <ImageButton
+            android:src="@drawable/pm"
+            android:id="@+id/btnPizza"
+            android:layout_width="180dp"
+            android:layout_height="150dp"
+            android:text="Pizza"
+            android:scaleType="fitXY"
+            android:adjustViewBounds="true"
+            android:layout_margin="10dp"/>
+
+        <ImageButton
+            android:src="@drawable/bm"
+            android:id="@+id/btnBurgers"
+            android:layout_width="180dp"
+            android:layout_height="150dp"
+            android:text="Burgers"
+            android:scaleType="fitXY"
+            android:adjustViewBounds="true"
+            android:layout_margin="10dp"/>
+
+        <ImageButton
+            android:src="@drawable/sum"
+            android:id="@+id/btnSushi"
+            android:layout_width="180dp"
+            android:layout_height="150dp"
+            android:text="Sushi"
+            android:scaleType="fitXY"
+            android:adjustViewBounds="true"
+            android:layout_margin="10dp"/>
+
+        <ImageButton
+            android:src="@drawable/dem"
+            android:id="@+id/btnDesserts"
+            android:layout_width="180dp"
+            android:layout_height="150dp"
+            android:text="Desserts"
+            android:scaleType="fitXY"
+            android:adjustViewBounds="true"
+            android:layout_margin="10dp"/>
+
+        <ImageButton
+            android:src="@drawable/dm"
+            android:id="@+id/btnDrinks"
+            android:layout_width="180dp"
+            android:layout_height="150dp"
+            android:text="Drinks"
+            android:scaleType="fitXY"
+            android:adjustViewBounds="true"
+            android:layout_margin="10dp"/>
+
+        <ImageButton
+            android:src="@drawable/sm"
+            android:id="@+id/btnSalads"
+            android:layout_width="180dp"
+            android:layout_height="150dp"
+            android:text="Salads"
+            android:scaleType="fitXY"
+            android:adjustViewBounds="true"
+            android:layout_margin="10dp"/>
+    </GridLayout>
+    <Button
+
+        android:layout_below="@id/gridLayout"
+        android:id="@+id/cartButton"
+        android:layout_width="250dp"
+        android:backgroundTint="#fff"
+        android:textColor="#d1ae98"
+        android:layout_marginTop="50dp"
+        android:layout_centerHorizontal="true"
+        android:layout_height="wrap_content"
+        android:text="View Cart"
+        android:textSize="22dp"/>
+    <Button
+
+        android:layout_below="@id/cartButton"
+        android:id="@+id/scanbtn"
+        android:layout_width="250dp"
+        android:backgroundTint="#fff"
+        android:textColor="#d1ae98"
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"
+        android:layout_height="wrap_content"
+        android:text="Food Scanner"
+        android:textSize="22dp"/>
+</RelativeLayout>
